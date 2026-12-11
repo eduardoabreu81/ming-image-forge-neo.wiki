@@ -22,7 +22,7 @@ Restart Forge Neo so the text encoder appears in the list. Which file to pick: [
 
 ## 3. Your first picture
 
-1. Pick the **ming** UI preset. It sets Euler, the **Ming** schedule, 12 steps and CFG 1.
+1. Pick the **Ming-Image** UI preset (**ming** on an older Forge Neo). It sets Euler, the **Ming** schedule, 12 steps and CFG 1.
 2. Pick the checkpoint, then under **VAE / Text Encoder** the text encoder and `ming_image_vae_bf16`.
 3. Set 2048×2048 (upstream's default) or 1024×1024.
 4. Prompt: `A minimalist poster: a red circle on cream paper, the word CALM in bold sans-serif`
@@ -52,7 +52,7 @@ Open the **Ming-Image** section under the generation settings, tick **Transparen
 ## 7. Layers
 
 1. Download `ming_image_0.1_design_layer_int8_convrot` (to `models/Stable-diffusion`) and `ming_image_0.1_ling_mini_2.0_layer_int8_convrot` (to `models/text_encoder`), and restart.
-2. Pick the **ming-layer** preset, the Design-Layer checkpoint and its own text encoder.
+2. Pick the **Ming-Image Layer** preset (**ming-layer** on an older Forge Neo), the Design-Layer checkpoint and its own text encoder.
 3. In **img2img**, put the picture in and write `Decompose this image into 4 layers.`
 4. **Generate.** The gallery shows the composite, then layers 1 to 4.
 
@@ -60,4 +60,4 @@ More in [Layers](https://github.com/eduardoabreu81/ming-image-forge-neo/wiki/Lay
 
 ## Before uninstalling
 
-Switch the UI preset to another one first: the **ming** and **ming-layer** presets exist only while the extension is installed.
+Switch the UI preset to another one first: the **Ming-Image** and **Ming-Image Layer** presets (**ming** and **ming-layer** on an older Forge Neo) exist only while the extension is installed.

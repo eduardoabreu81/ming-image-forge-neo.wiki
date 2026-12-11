@@ -37,7 +37,7 @@ Details: [Models](https://github.com/eduardoabreu81/ming-image-forge-neo/wiki/Mo
 
 | Option | Quality | Speed | Notes |
 | --- | --- | --- | --- |
-| Plain prompt, 2048×2048, ming preset | 🟦🟦🟦🟦🟦 | 🟩🟩🟩🟩 | The main word sharp; small print around it is made up |
+| Plain prompt, 2048×2048, Ming-Image preset | 🟦🟦🟦🟦🟦 | 🟩🟩🟩🟩 | The main word sharp; small print around it is made up |
 | Layout JSON with the bf16 checkpoint | 🟦🟦🟦🟦🟦 | 🟩🟩🟩🟩 | Panels, places and labels as written |
 | Layout JSON with the int8 checkpoint | 🟨🟨🟨 | 🟦🟦🟦🟦🟦 | Places right, labels twice, one of them wrong |
 | Layout with Dynamic Prompts or `#` colors | 🟦🟦🟦🟦🟦 | 🟦🟦🟦🟦🟦 | Byte-identical with Dynamic Prompts on and off; colors honored |
@@ -63,9 +63,9 @@ Not tested on a GPU: cards under 48 GB, LoRAs, hires fix, CFG above 1 with the D
 
 ## The short version
 
-- **48 GB card:** the bf16 checkpoint and the int8 text encoder, the **ming** preset; about 33 GiB at the peak at 2048×2048.
+- **48 GB card:** the bf16 checkpoint and the int8 text encoder, the **Ming-Image** preset (**ming** on an older Forge Neo); about 33 GiB at the peak at 2048×2048.
 - **Less VRAM:** the int8 checkpoint and the W4A8 text encoder peaked at 22.3 GiB at 2048×2048 - untested on smaller cards.
 - **Text in a layout:** the bf16 checkpoint.
 - **Change one thing in a picture:** img2img, Denoising strength 1, an instruction such as "Change the word CALM to RELAX, keep everything else". One picture at a time.
 - **A cutout:** tick **Transparent background (RGBA PNG)**.
-- **Layers for editing elsewhere:** the Design-Layer pair, the **ming-layer** preset, img2img, `Decompose this image into 4 layers.`
+- **Layers for editing elsewhere:** the Design-Layer pair, the **Ming-Image Layer** preset (**ming-layer** on an older Forge Neo), img2img, `Decompose this image into 4 layers.`

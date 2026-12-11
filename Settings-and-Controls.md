@@ -6,10 +6,10 @@ Ming-Image uses Forge Neo's own controls. The extension adds two UI presets, one
 
 | Preset | Sampler | Schedule type | Steps | CFG | Shift slider | For |
 | --- | --- | --- | ---: | ---: | --- | --- |
-| **ming** | Euler | Ming | 12 | 1 | hidden (automatic) | Ming-Image Design: text to image, layouts, editing, transparency |
-| **ming-layer** | Euler | Ming | 12 | 3 | hidden (automatic) | Ming-Image Design-Layer |
+| **Ming-Image** (**ming**) | Euler | Ming | 12 | 1 | hidden (automatic) | Ming-Image Design: text to image, layouts, editing, transparency |
+| **Ming-Image Layer** (**ming-layer**) | Euler | Ming | 12 | 3 | hidden (automatic) | Ming-Image Design-Layer |
 
-These are upstream's settings (`inference_profile.py`). The presets are registered the same way as Forge Neo's own, so their values can be changed on their page of **Settings** and the preset keeps yours.
+These are upstream's settings (`inference_profile.py`). The presets are registered the same way as Forge Neo's own, so their values can be changed in Forge's **Preset Editor** (on their page of **Settings** on an older Forge Neo) and the preset keeps yours. The names in parentheses are the ones on an older Forge Neo.
 
 ## Schedule: Ming
 
@@ -17,7 +17,7 @@ The **Ming** schedule is upstream's flow grid: `linspace(1, 0, steps)`, shifted.
 
 ## Shift
 
-With the Shift slider hidden (the default), the shift follows the picture size, as in upstream's pipeline: `e^1.35 ≈ 3.86` from 1024×1024 up, less below it (a line from `e^0.5` at 256×256 to `e^1.15` just under 1024×1024). Show the slider on the preset's page of **Settings** and the extension uses its value instead.
+With the Shift slider hidden (the default), the shift follows the picture size, as in upstream's pipeline: `e^1.35 ≈ 3.86` from 1024×1024 up, less below it (a line from `e^0.5` at 256×256 to `e^1.15` just under 1024×1024). Show the slider on the preset in Forge's **Preset Editor** (on the preset's page of **Settings** on an older Forge Neo) and the extension uses its value instead.
 
 > [!NOTE]
 > The infotext still prints the slider's value (`Shift: 3.0` in our tests) even while the hidden slider is ignored. Our pictures were made with the automatic shift.
@@ -25,7 +25,7 @@ With the Shift slider hidden (the default), the shift follows the picture size, 
 ## CFG and the negative prompt
 
 - **CFG 1 means no CFG pass**, which is how upstream samples the Design checkpoint: it is distilled for it.
-- Upstream's guidance `g` computes `pos + g · (pos − neg)`; Forge's CFG `s` computes `neg + s · (pos − neg)`, which is `pos + (s − 1) · (pos − neg)`. So **Forge's CFG is upstream's guidance plus one**: upstream's 2.0 for Design-Layer is Forge's 3, which the ming-layer preset sets.
+- Upstream's guidance `g` computes `pos + g · (pos − neg)`; Forge's CFG `s` computes `neg + s · (pos − neg)`, which is `pos + (s − 1) · (pos − neg)`. So **Forge's CFG is upstream's guidance plus one**: upstream's 2.0 for Design-Layer is Forge's 3, which the Ming-Image Layer preset sets.
 - With an **empty negative prompt**, the negative pass reads the prompt's own conditioning zeroed, as upstream does. A negative prompt you type is encoded like a positive one - a Forge extra, not upstream's, and not tested.
 
 ## The Ming-Image section

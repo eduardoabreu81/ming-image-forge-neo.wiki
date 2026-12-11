@@ -71,7 +71,7 @@ Everything is added at startup when the compatibility check passes:
 | `ConditionCrossAttn.can_concat` | Keep conditionings of different lengths apart |
 | `dynamic_args.can_reference` | Let ImageStitch Integrated pass its pictures to Ming-Image |
 | `samples_to_images_tensor` | Live preview of Design-Layer's first frame only |
-| Schedulers, presets, settings | The Ming schedule, the ming and ming-layer presets, the editing setting |
+| Schedulers, presets, settings | The Ming schedule, the Ming-Image and Ming-Image Layer presets (ming and ming-layer on an older Forge Neo), the editing setting |
 
 ## Licenses
 

@@ -10,7 +10,7 @@ Ming-Image can change a picture by an instruction and keep the rest. The picture
 
 ## How to edit
 
-1. Load a Ming-Image 0.2 Design checkpoint with the **ming** preset.
+1. Load a Ming-Image 0.2 Design checkpoint with the **Ming-Image** preset (**ming** on an older Forge Neo).
 2. Put the picture in **img2img**.
 3. Set **Denoising strength** to 1.
 4. Write the change as the prompt: what changes, and that the rest stays.

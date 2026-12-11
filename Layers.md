@@ -6,14 +6,14 @@
 | --- | --- | --- | --- | --- |
 | ![The CALM poster rebuilt](https://raw.githubusercontent.com/wiki/eduardoabreu81/ming-image-forge-neo/media/layer-composite.jpg) | ![The red circle with CALM, on transparency](https://raw.githubusercontent.com/wiki/eduardoabreu81/ming-image-forge-neo/media/layer-01.png) | ![The word CALM in cream, on transparency](https://raw.githubusercontent.com/wiki/eduardoabreu81/ming-image-forge-neo/media/layer-02.png) | ![The word CALM in grey, on transparency](https://raw.githubusercontent.com/wiki/eduardoabreu81/ming-image-forge-neo/media/layer-03.png) | ![The cream paper alone, no circle](https://raw.githubusercontent.com/wiki/eduardoabreu81/ming-image-forge-neo/media/layer-04-background.jpg) |
 
-*The CALM poster split into 4 layers - Design-Layer int8 with its int8 text encoder, ming-layer preset (Euler, Ming, 12 steps, CFG 3), 1024×1024, seed 42, 211 s, 34.7 GiB at the peak. The layers are transparent where the page background shows through.*
+*The CALM poster split into 4 layers - Design-Layer int8 with its int8 text encoder, Ming-Image Layer preset (Euler, Ming, 12 steps, CFG 3), 1024×1024, seed 42, 211 s, 34.7 GiB at the peak. The layers are transparent where the page background shows through.*
 
 What came out: the background (layer 4) was rebuilt clean under the circle, with no trace of it; layer 1 holds the circle with its word. Layers 2 and 3 both hold the word again, so with fewer real parts than layers the model repeats one.
 
 ## How to use it
 
 1. Download the Design-Layer pair from [Comfy-Org/Ming-Image](https://huggingface.co/Comfy-Org/Ming-Image): `diffusion_models/ming_image_0.1_design_layer_int8_convrot` (6.2 GB) and `text_encoders/ming_image_0.1_ling_mini_2.0_layer_int8_convrot` (19.5 GB). Restart Forge Neo.
-2. Pick the **ming-layer** UI preset, the Design-Layer checkpoint, and under **VAE / Text Encoder** its own text encoder and `ming_image_vae_bf16`.
+2. Pick the **Ming-Image Layer** UI preset (**ming-layer** on an older Forge Neo), the Design-Layer checkpoint, and under **VAE / Text Encoder** its own text encoder and `ming_image_vae_bf16`.
 3. Go to **img2img** and put the picture in.
 4. Prompt: `Decompose this image into 4 layers.` (or a line `Number of layers: 4`). An empty prompt asks for 5, upstream's default.
 5. **Generate.**

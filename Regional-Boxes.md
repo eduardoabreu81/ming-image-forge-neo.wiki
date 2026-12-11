@@ -11,8 +11,8 @@
 ## Setting it up
 
 1. Install [Regional Boxes](https://github.com/eduardoabreu81/sd-regional-boxes-neo) 0.6.0 or newer next to this extension.
-2. Load a Ming-Image checkpoint, or pick the **ming** preset.
-3. Open **Regional Boxes** in txt2img. **Auto** picks the Ming-Image format when the preset is **ming** or the checkpoint has "ming" as a word in its name (Comfy-Org's file names do); the panel shows `→ Ming-Image: layers JSON`. You can also pick **Ming-Image (layers JSON in the prompt)** yourself.
+2. Load a Ming-Image checkpoint, or pick the **Ming-Image** preset (**ming** on an older Forge Neo).
+3. Open **Regional Boxes** in txt2img. **Auto** picks the Ming-Image format when the preset is a Ming-Image one or the checkpoint has "ming" as a word in its name (Comfy-Org's file names do); the panel shows `→ Ming-Image: layers JSON`. You can also pick **Ming-Image (layers JSON in the prompt)** yourself.
 
 ## Drawing a layout
 
