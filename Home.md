@@ -31,6 +31,7 @@ Generate with [Ming-Image](https://github.com/inclusionAI/Ming-Image) by inclusi
 | Which files and settings | The [Overview](https://github.com/eduardoabreu81/ming-image-forge-neo/wiki/Overview) rates every tested option from 1 to 5 |
 | See what it can do | [Examples](https://github.com/eduardoabreu81/ming-image-forge-neo/wiki/Examples), what went wrong in [Bloopers](https://github.com/eduardoabreu81/ming-image-forge-neo/wiki/Bloopers), and every test picture in [All Generations](https://github.com/eduardoabreu81/ming-image-forge-neo/wiki/All-Generations) |
 | Something went wrong | [Troubleshooting](https://github.com/eduardoabreu81/ming-image-forge-neo/wiki/Troubleshooting) |
+| What changed in each version | [Changelog](https://github.com/eduardoabreu81/ming-image-forge-neo/wiki/Changelog) |
 
 ## What to expect
 
