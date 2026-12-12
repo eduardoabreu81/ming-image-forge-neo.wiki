@@ -28,5 +28,6 @@
 - [Troubleshooting](https://github.com/eduardoabreu81/ming-image-forge-neo/wiki/Troubleshooting)
 - [Technical Details](https://github.com/eduardoabreu81/ming-image-forge-neo/wiki/Technical-Details)
 - [Roadmap](https://github.com/eduardoabreu81/ming-image-forge-neo/wiki/Roadmap)
+- [Changelog](https://github.com/eduardoabreu81/ming-image-forge-neo/wiki/Changelog)
 
 [Repository](https://github.com/eduardoabreu81/ming-image-forge-neo) · [Issues](https://github.com/eduardoabreu81/ming-image-forge-neo/issues)
