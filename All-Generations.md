@@ -128,7 +128,7 @@ Infotext: `Ming references: 2`. The model copied Image-2; ComfyUI did the same (
 RGBA, 4-channel, transparent background, A glossy red apple, isolated
 ```
 
-Infotext: `Transparent background: True`. 82% of the picture at alpha 0. The infotext of this text-to-image run also says `Ming references: 2`, although no picture was given: it ran right after a two-picture edit that stopped with an error (since fixed), and that edit's pictures stayed loaded. After an edit that finishes normally, the next text-to-image run has no references (checked); see the [Roadmap](https://github.com/eduardoabreu81/ming-image-forge-neo/wiki/Roadmap#to-look-into).
+Infotext: `Transparent background: True`. 82% of the picture at alpha 0. The infotext of this text-to-image run also says `Ming references: 2`, although no picture was given: it ran right after a two-picture edit that stopped with an error (since fixed), and that edit's pictures stayed loaded. After an edit that finishes normally, the next text-to-image run has no references (checked).
 
 ---
 

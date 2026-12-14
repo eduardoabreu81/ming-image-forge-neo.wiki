@@ -59,7 +59,7 @@ Details: [Editing and References](https://github.com/eduardoabreu81/ming-image-f
 
 ## Not rated yet
 
-Not tested on a GPU: cards under 48 GB, LoRAs, hires fix, CFG above 1 with the Design checkpoint, img2img with a Denoising strength below 1, the Ming-Image 0.1 Design checkpoints, the bf16 Design-Layer files and the 0.1 bf16 text encoder. See the [Roadmap](https://github.com/eduardoabreu81/ming-image-forge-neo/wiki/Roadmap).
+Not tested on a GPU: cards under 48 GB, LoRAs, hires fix, CFG above 1 with the Design checkpoint, img2img with a Denoising strength below 1, the Ming-Image 0.1 Design checkpoints, the bf16 Design-Layer files and the 0.1 bf16 text encoder.
 
 ## The short version
 
