@@ -2,6 +2,12 @@
 
 See also the [releases](https://github.com/eduardoabreu81/ming-image-forge-neo/releases).
 
+## v0.3.0 - Runs On reForge
+
+- **Works on reForge** - on [reForge](https://github.com/Panchovix/stable-diffusion-webui-reForge) (Gradio 6), which runs Ming-Image itself, the extension adds what reForge lacks: editing with a picture in its **Reference images** field, the `#` colors of a layout, the **Ming** schedule type with the shift that fits the picture's size, and the **Transparent background** checkbox. Without the checkbox, pictures are saved on white instead of with whatever transparency the model happens to make
+- **Generates again on the current Forge Neo** - since Forge Neo's update of December 13, every Ming-Image generation stopped with `set_shift() takes 2 positional arguments but 4 were given`. It works on the new Forge Neo and on older ones
+- **A layout keeps its colors with a transparent background** - with **Transparent background** on, the `#` colors of a layout were lost and it came out in grays
+
 ## v0.2.0 - Forge Neo's New Presets
 
 - **Works with Forge Neo's new UI presets** - after Forge Neo's [presets update](https://github.com/Haoming02/sd-webui-forge-classic/pull/1680) the extension stayed disabled; it now loads on the new Forge Neo and on older ones. The presets are now called **Ming-Image** and **Ming-Image Layer**, and show in Forge's **Preset Editor** (Settings > System), where you can change them
