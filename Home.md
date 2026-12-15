@@ -1,6 +1,6 @@
 # Ming-Image for Forge Neo
 
-Generate with [Ming-Image](https://github.com/inclusionAI/Ming-Image) by inclusionAI inside [Forge Neo](https://github.com/Haoming02/sd-webui-forge-classic/tree/neo). You use the same checkpoint selector, prompt box and **Generate** button as for any other model; Ming-Image reads your prompt with its Ling-mini-2.0 text encoder (a mixture-of-experts language model) and draws it with its NextDiT image model.
+Generate with [Ming-Image](https://github.com/inclusionAI/Ming-Image) by inclusionAI inside [Forge Neo](https://github.com/Haoming02/sd-webui-forge-classic/tree/neo) or [reForge](https://github.com/Panchovix/stable-diffusion-webui-reForge). You use the same checkpoint selector, prompt box and **Generate** button as for any other model; Ming-Image reads your prompt with its Ling-mini-2.0 text encoder (a mixture-of-experts language model) and draws it with its NextDiT image model.
 
 [![The four-seasons layout: one log cabin in spring, summer, autumn and winter, each panel labeled](https://raw.githubusercontent.com/wiki/eduardoabreu81/ming-image-forge-neo/media/seasons-dit-bf16-te-int8.jpg)](https://github.com/eduardoabreu81/ming-image-forge-neo/wiki/Layout-JSON)
 
@@ -12,7 +12,7 @@ Generate with [Ming-Image](https://github.com/inclusionAI/Ming-Image) by inclusi
 | Editing with a reference | Transparent background | Layers (Design-Layer) |
 
 > [!IMPORTANT]
-> **Version 0.1.0, the first release.** Checked on an NVIDIA A40 (48 GB) with Forge Neo 2.33 (commit `6d5aa3bc`). Cards with less than 48 GB have not been tested yet; the VRAM peaks on the A40 were 22.3 to 34.7 GiB ([Performance and Memory](https://github.com/eduardoabreu81/ming-image-forge-neo/wiki/Performance-and-Memory)).
+> **Version 0.3.0.** Checked on an NVIDIA A40 (48 GB) with Forge Neo 2.34 (commit `48805ea7`) and reForge (commit `fc0ba096`). Cards with less than 48 GB have not been tested yet; the VRAM peaks on the A40 were 22.3 to 34.7 GiB ([Performance and Memory](https://github.com/eduardoabreu81/ming-image-forge-neo/wiki/Performance-and-Memory)).
 
 ## What it does
 
@@ -22,6 +22,7 @@ Generate with [Ming-Image](https://github.com/inclusionAI/Ming-Image) by inclusi
 - **Transparency:** real RGBA PNGs from Ming-Image's RGBA autoencoder ([Transparency](https://github.com/eduardoabreu81/ming-image-forge-neo/wiki/Transparency)).
 - **Layers:** Ming-Image 0.1 Design-Layer splits a picture into N RGBA layers ([Layers](https://github.com/eduardoabreu81/ming-image-forge-neo/wiki/Layers)).
 - **Native Forge:** Forge Neo's own loader, samplers, memory management and presets. No separate program, no new tab, no extra Python packages, no Forge file changed.
+- **reForge:** editing, layout colors, the Ming schedule type and transparent backgrounds work there too; layers are Forge Neo only ([how](https://github.com/eduardoabreu81/ming-image-forge-neo#-reforge)).
 
 ## Where to start
 
