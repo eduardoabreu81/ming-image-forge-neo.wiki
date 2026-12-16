@@ -1,4 +1,4 @@
-**Version 0.1.0** - text to image, layout prompts, editing with one reference, transparency and Design-Layer checked on an NVIDIA A40 (48 GB). [README](https://github.com/eduardoabreu81/ming-image-forge-neo) · [Examples](https://github.com/eduardoabreu81/ming-image-forge-neo/wiki/Examples)
+**Version 0.3.0** - text to image, layout prompts, editing with one reference, transparency and Design-Layer checked on an NVIDIA A40 (48 GB). [README](https://github.com/eduardoabreu81/ming-image-forge-neo) · [Examples](https://github.com/eduardoabreu81/ming-image-forge-neo/wiki/Examples)
 
 <div align="center">
 
