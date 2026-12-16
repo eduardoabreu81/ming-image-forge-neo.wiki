@@ -2,6 +2,10 @@
 
 See also the [releases](https://github.com/eduardoabreu81/ming-image-forge-neo/releases).
 
+## v0.3.1 - Edits With Any Seed
+
+- **Edits no longer come out burned** - editing a picture with the seed and size that made it gave harsh contrast and black and white grain, on Forge Neo and on reForge. Any seed works now. Edits with the same seed and settings as before come out different; text-to-image pictures stay the same
+
 ## v0.3.0 - Runs On reForge
 
 - **Works on reForge** - on [reForge](https://github.com/Panchovix/stable-diffusion-webui-reForge) (Gradio 6), which runs Ming-Image itself, the extension adds what reForge lacks: editing with a picture in its **Reference images** field, the `#` colors of a layout, the **Ming** schedule type with the shift that fits the picture's size, and the **Transparent background** checkbox. Without the checkbox, pictures are saved on white instead of with whatever transparency the model happens to make
