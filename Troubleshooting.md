@@ -28,6 +28,7 @@ The extension explains what is wrong instead of failing silently. Its messages a
 
 | Message or symptom | What to do |
 | --- | --- |
+| An edit comes out burned: harsh contrast, black and white grain | Update the extension: before version 0.3.1 that happened to an edit with the seed and size that made its picture ([why](https://github.com/eduardoabreu81/ming-image-forge-neo/wiki/Editing-and-References#any-seed-works)). |
 | `Ming-Image Design-Layer decomposes a picture: put it in img2img (Denoising strength 1); txt2img has none` | Design-Layer works only in img2img, with a picture. |
 | `[Ming-Image] Design-Layer: Denoising strength 1` | Information: the layers always start from noise. |
 | `[Ming-Image] the prompts of one batch ask for [...] layers: making N for all of them` | Give every prompt of a batch the same layer count. |

@@ -20,6 +20,16 @@ The setting **Settings → Stable Diffusion → Ming-Image → [Ming-Image] Use 
 
 Upstream's README makes no claim about editing quality for 0.2 Design (Comfy-Org's published edit workflow is for 0.1 Design); in our test with 0.2 it worked.
 
+## Any seed works
+
+A picture grows from random noise, and the seed and the size decide that noise. Before version 0.3.1, an edit with the seed and size that had made its picture started from the very noise the picture had grown from: the model took the match for detail, and the edit came out burned, with harsh contrast and black and white grain.
+
+![A chef tossing vegetables over orange flames; the edit to blue flames and a white apron before version 0.3.1, burned; and the same edit now, clean](https://raw.githubusercontent.com/wiki/eduardoabreu81/ming-image-forge-neo/media/edit-same-seed.jpg)
+
+*"Make the flames bright blue and the apron white, keep everything else" - int8 checkpoint, 1024×1024, 12 steps, with the seed that made the picture: the picture, the edit before version 0.3.1, and the edit now.*
+
+The extension now shuffles the starting noise of every edit, in an order that follows from the reference picture. The same seed, settings and picture still give the same edit; it does not match the one an older version made with that seed. Pictures made from text do not change.
+
 ## More than one reference
 
 Extra pictures can go in through **ImageStitch Integrated**, after the img2img picture (our prompt called the img2img picture Image-1 and the ImageStitch one Image-2). **With two pictures it did not work**: the model copied Image-2 and took only small details of Image-1. ComfyUI gave the same picture with the same files, so this is a limit of the model, not of the extension. Upstream uses one reference.
@@ -44,6 +54,5 @@ The two single-reference edits took 88 s (int8) and 98 s (bf16) for the whole re
 
 ## Not tested
 
-- Edits of photos, and larger edits than a word.
 - Edits at 2048×2048.
 - The vision tower's numbers against ComfyUI's (the edits matched ComfyUI's by eye).

@@ -12,7 +12,7 @@ Generate with [Ming-Image](https://github.com/inclusionAI/Ming-Image) by inclusi
 | Editing with a reference | Transparent background | Layers (Design-Layer) |
 
 > [!IMPORTANT]
-> **Version 0.3.0.** Checked on an NVIDIA A40 (48 GB) with Forge Neo 2.34 (commit `48805ea7`) and reForge (commit `fc0ba096`). Cards with less than 48 GB have not been tested yet; the VRAM peaks on the A40 were 22.3 to 34.7 GiB ([Performance and Memory](https://github.com/eduardoabreu81/ming-image-forge-neo/wiki/Performance-and-Memory)).
+> **Version 0.3.1.** Checked on an NVIDIA A40 (48 GB) with Forge Neo 2.34 (commit `48805ea7`) and reForge (commit `fc0ba096`). Cards with less than 48 GB have not been tested yet; the VRAM peaks on the A40 were 22.3 to 34.7 GiB ([Performance and Memory](https://github.com/eduardoabreu81/ming-image-forge-neo/wiki/Performance-and-Memory)).
 
 ## What it does
 
