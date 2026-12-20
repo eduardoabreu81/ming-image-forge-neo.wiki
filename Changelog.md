@@ -2,6 +2,10 @@
 
 See also the [releases](https://github.com/eduardoabreu81/ming-image-forge-neo/releases).
 
+## v0.3.2 - Off reForge's Verified List
+
+- **Off reForge's list of verified scripts** - the extension no longer adds itself to it, so reForge decides which scripts it has verified. reForge's notice about scripts not verified with a model family may name this extension again
+
 ## v0.3.1 - Edits With Any Seed
 
 - **Edits no longer come out burned** - editing a picture with the seed and size that made it gave harsh contrast and black and white grain, on Forge Neo and on reForge. Any seed works now. Edits with the same seed and settings as before come out different; text-to-image pictures stay the same
